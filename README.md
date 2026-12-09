@@ -110,6 +110,7 @@ A curated list of awesome fabrication resources.
 
 ## Webapps
 
+- [GEWU] - Deterministic cost-model quoting for laser cutting, bending, welding, CNC and injection molding; returns a refusal code with the reason when a part is outside the process window (open source, MIT).
 - [Plywood Cut Optimizer] - Enter your cut list, get an optimized sheet layout with waste percentage.
 - [ThreeDee AI 3D Generator] - Web app to generate 3D models from text prompts or a single image.
 - [ThreeDee AI 3D Bust Maker] - Web app to generate printable 3D bust models from one portrait photo.
@@ -119,4 +120,4 @@ A curated list of awesome fabrication resources.
 [SimplexGen]: https://simplexgen.com
 [ThreeDee AI 3D Bust Maker]: https://www.threedee.design/products/3d-bust-maker/
 [ThreeDee AI 3D Generator]: https://www.threedee.design/products/ai-3d-generator/
-
+[GEWU]: https://api.gewu-quote.workers.dev/en
