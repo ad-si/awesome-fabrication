@@ -114,9 +114,10 @@ A curated list of awesome fabrication resources.
 - [ThreeDee AI 3D Generator] - Web app to generate 3D models from text prompts or a single image.
 - [ThreeDee AI 3D Bust Maker] - Web app to generate printable 3D bust models from one portrait photo.
 - [SimplexGen] - Web app to generate 3D models from text or images, with built-in mesh editing (simplify, smooth, subdivide, repair, retopology, boolean, UV unwrap, sculpting) and 3D-print prep.
-
+- [3DPlotter.app] - Browser-based SVG, city map, and single-line text to G-code generator for 3D printer pen plotters (Bambu Lab, Prusa, Ender), with dry-run previews and layered SVG/PNG exports.
+  
 [Plywood Cut Optimizer]: https://tools.modologystudios.com/plywood-cut-optimizer/
 [SimplexGen]: https://simplexgen.com
 [ThreeDee AI 3D Bust Maker]: https://www.threedee.design/products/3d-bust-maker/
 [ThreeDee AI 3D Generator]: https://www.threedee.design/products/ai-3d-generator/
-
+[3DPlotter.app]: https://3dplotter.app
